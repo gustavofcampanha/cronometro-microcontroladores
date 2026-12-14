@@ -1,0 +1,15 @@
+# Arquivos gerados pelo mikroC
+*.hex
+*.asm.bak
+*.dbg
+*.dct
+*.dlt
+*.lst
+*.mcl
+*.cp
+*.log
+*.brk
+*.bmk
+*.ini
+*_callertable.txt
+*.user.dic
